@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waifu Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="waifu-wrapper">
+        <header class="waifu-header">
+            <h1 class="waifu-title">Waifu Gallery</h1>
+        </header>
+
+        <main class="waifu-main">
+            <section class="waifu-search-section">
+                <div class="waifu-search-container">
+                    <input 
+                        type="text" 
+                        id="waifu-search-input" 
+                        class="waifu-search-input" 
+                        placeholder="Enter tag to search"
+                    >
+                    <select 
+                        id="waifu-limit-select" 
+                        class="waifu-limit-select"
+                    >
+                        <option value="5">5 images</option>
+                        <option value="10">10 images</option>
+                        <option value="20" selected>20 images</option>
+                        <option value="30">30 images</option>
+                    </select>
+                    <button 
+                        id="waifu-search-button" 
+                        class="waifu-search-button"
+                    >
+                        Search
+                    </button>
+                </div>
+                <div class="waifu-sample-tags">
+                    <span class="waifu-sample-tags-label">Sample tags:</span>
+                    <div class="waifu-tags-container">
+                        <span class="waifu-tag-item" data-tag="maid">maid</span>
+                        <span class="waifu-tag-item" data-tag="waifu">waifu</span>
+                        <span class="waifu-tag-item" data-tag="oppai">oppai</span>
+                        <span class="waifu-tag-item" data-tag="uniform">uniform</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="waifu-results-section">
+                <div id="waifu-loading" class="waifu-loading waifu-hidden">
+                    Loading...
+                </div>
+                <div id="waifu-error" class="waifu-error waifu-hidden"></div>
+                <div id="waifu-gallery" class="waifu-gallery"></div>
+            </section>
+        </main>
+
+        <footer class="waifu-footer">
+            <p class="waifu-footer-text">
+                Images from <a href="https://waifu.im/" target="_blank" class="waifu-footer-link">Waifu.im API</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
